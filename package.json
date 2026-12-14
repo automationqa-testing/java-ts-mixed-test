@@ -1,0 +1,17 @@
+{
+  "name": "java-ts-mixed-test",
+  "version": "1.0.0",
+  "description": "Test repo for TP-6721: mixed Java+TypeScript repo where Java is secondary language",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "typescript": "^5.3.0"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^1.0.0",
+    "vitest": "^1.0.0"
+  }
+}
