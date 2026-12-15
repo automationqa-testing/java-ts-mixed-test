@@ -22,3 +22,5 @@ Reproduces the bug where `coverage_delta` completes with 0 result rows because `
 - `jacoco` is planned even though Java is secondary
 - `coverage_delta` has at least 1 result row
 - `def_use` is not skipped with `STUB_NO_JACOCO_FOUND`
+
+<!-- dummy commit 2026-12-15 to re-run the scan -->
